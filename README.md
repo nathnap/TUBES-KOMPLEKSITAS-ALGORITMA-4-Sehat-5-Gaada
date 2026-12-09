@@ -110,7 +110,7 @@ Algoritma Sequential Search dipilih karena sesuai dengan kebutuhan sistem pencar
 2. **Struktur data sederhana:** Data mahasiswa dapat disimpan menggunakan array tanpa membutuhkan struktur data yang kompleks.
 3. **Tidak membutuhkan data terurut:** Sequential Search dapat melakukan pencarian tanpa harus mengurutkan data terlebih dahulu.
 4. **Mudah dibandingkan:** Pendekatan iteratif dan rekursif dapat digunakan untuk menyelesaikan permasalahan pencarian yang sama sehingga perbandingan lebih terarah.
-5. **Mudah diuji dengan berbagai ukuran input:** Pengujian dapat dilakukan menggunakan jumlah data yang berbeda, misalnya 100, 500, 1.000, hingga 10.000 data mahasiswa.
+5. **Mudah diuji dengan berbagai ukuran input:** Pengujian dapat dilakukan menggunakan jumlah data yang berbeda, misalnya 100, 500, 1.000, hingga 3.000 data mahasiswa.
 
 Dengan demikian, studi kasus ini dapat digunakan untuk menganalisis perbedaan kompleksitas waktu, penggunaan memori, serta performa kedua pendekatan.
 
