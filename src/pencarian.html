@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pencarian Data Mahasiswa</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #29276f;
+            font-size: 25px;
+            text-align: center;
+        }
+
+        .deskripsi {
+            color: #666;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        label {
+            display: block;
+            margin-top: 25px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 12px;
+            background: #302d83;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4541a5;
+        }
+
+        .contoh {
+            margin-top: 12px;
+            color: #777;
+            font-size: 13px;
+        }
+
+        .hasil {
+            margin-top: 25px;
+            padding: 18px;
+            background: #f8f9fc;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            white-space: pre-line;
+            line-height: 1.8;
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            color: #888;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Sistem Pencarian Data Mahasiswa</h1>
+
+        <p class="deskripsi">
+            Pencarian data mahasiswa berdasarkan NIM
+            menggunakan algoritma Sequential Search
+            Iteratif dan Rekursif.
+        </p>
+
+        <form id="searchForm">
+
+            <label for="nimInput">
+                Masukkan NIM Mahasiswa
+            </label>
+
+            <input
+                type="text"
+                id="nimInput"
+                placeholder="Contoh: MHS000003"
+            >
+
+            <p class="contoh">
+                Contoh NIM tersedia:
+                MHS000001, MHS000002, MHS000003,
+                MHS000004, MHS000005.
+            </p>
+
+            <button type="submit">
+                Cari Data Mahasiswa
+            </button>
+
+        </form>
+
+        <div id="hasil" class="hasil" aria-live="polite">
+            Hasil pencarian akan ditampilkan di sini.
+        </div>
+
+        <div class="footer">
+            Tugas Besar Analisis Kompleksitas Algoritma
+            <br>
+            Sequential Search Iteratif vs Rekursif
+        </div>
+
+    </div>
+
+    <script src="pencarian.js" defer></script>
+
+</body>
+</html>
