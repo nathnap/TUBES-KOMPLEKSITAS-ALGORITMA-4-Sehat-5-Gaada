@@ -149,7 +149,8 @@ Aplikasi dikembangkan menggunakan bahasa pemrograman Java dan dijalankan melalui
 Data mahasiswa dibangkitkan secara otomatis untuk mempermudah pengujian dengan berbagai ukuran input. Setiap data memiliki NIM yang berbeda dan digunakan secara konsisten oleh algoritma iteratif maupun rekursif.
 
 ## 6. Screenshot Aplikasi
-<img width="813" height="660" alt="image" src="https://github.com/user-attachments/assets/e04ab83d-6dfe-444a-b2e4-fe310ed190e4" />
+![Uploading image.png…]()
+
 
 ## 7. Grafik Perbandingan Running Time
 
