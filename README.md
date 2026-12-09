@@ -25,8 +25,8 @@ Studi kasus yang diangkat adalah sistem pencarian data mahasiswa berdasarkan Nom
 Proses pencarian dilakukan dengan memeriksa setiap elemen pada array secara berurutan, dimulai dari elemen pertama hingga NIM yang dicari ditemukan atau seluruh elemen telah diperiksa.
 
 **Dataset yang digunakan:**
-- Sumber data: [Isi sumber dataset yang digunakan].
-- Jumlah data: [Isi jumlah data mahasiswa].
+- Sumber data: Random NIM.
+- Jumlah data: 5.
 - Struktur penyimpanan: Array.
 - Kolom data: NIM dan nama mahasiswa.
 
@@ -116,12 +116,10 @@ Dengan demikian, studi kasus ini dapat digunakan untuk menganalisis perbedaan ko
 
 ## 5. Cara Menjalankan Aplikasi
 
-Aplikasi dikembangkan menggunakan bahasa pemrograman Java dan dijalankan melalui terminal atau console.
+Aplikasi dikembangkan menggunakan bahasa pemrograman JavaScript dan dijalankan melalui Live Server Visual Studio Code.
 
 **Kebutuhan instalasi:**
-- Java Development Kit (JDK).
-- IDE seperti NetBeans atau Visual Studio Code (opsional).
-- Terminal atau Command Prompt.
+- Visual Studio Code (extension Live server)
 
 *Langkah menjalankan aplikasi:*
 1. Clone repository GitHub kelompok.
@@ -150,8 +148,6 @@ Data mahasiswa dibangkitkan secara otomatis untuk mempermudah pengujian dengan b
 
 ## 6. Screenshot Aplikasi
 <img width="1604" height="1308" alt="WhatsApp Image 2026-12-09 at 16 23 35 (1)" src="https://github.com/user-attachments/assets/58383e5d-2049-4fd3-99a0-d30cd0867dfe" />
-
-
 
 ## 7. Grafik Perbandingan Running Time
 
@@ -184,11 +180,7 @@ Konfigurasi pengujian:
 
 Pengukuran dilakukan pada proses algoritma pencarian, tanpa memasukkan proses pembuatan dataset dan tampilan output ke dalam waktu eksekusi.
 
-### 7.2 Tabel Hasil Pengukuran
-
-[Tempelkan tabel hasil pengukuran dari website penguji running time di sini.]
-
-### 7.3 Grafik Perbandingan
+### 7.2 Tabel Hasil Pengukuran dan Grafik Perbandingan
 
 ![Grafik perbandingan running time](screenshots/grafik-running-time.png)
 
