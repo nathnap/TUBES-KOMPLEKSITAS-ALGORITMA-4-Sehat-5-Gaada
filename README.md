@@ -149,6 +149,7 @@ Aplikasi dikembangkan menggunakan bahasa pemrograman Java dan dijalankan melalui
 Data mahasiswa dibangkitkan secara otomatis untuk mempermudah pengujian dengan berbagai ukuran input. Setiap data memiliki NIM yang berbeda dan digunakan secara konsisten oleh algoritma iteratif maupun rekursif.
 
 ## 6. Screenshot Aplikasi
+<img width="813" height="660" alt="image" src="https://github.com/user-attachments/assets/e04ab83d-6dfe-444a-b2e4-fe310ed190e4" />
 
 ## 7. Grafik Perbandingan Running Time
 
@@ -156,16 +157,15 @@ Pengujian running time dilakukan untuk mengetahui perbedaan waktu eksekusi antar
 
 **Grafik perbandingan running time:**
 
-
 **Tabel hasil pengukuran:**
 
 | n (Jumlah Data) | Iteratif (ms) | Rekursif (ms) |
 |---:|---:|---:|
-| 100 | [Hasil] | [Hasil] |
-| 500 | [Hasil] | [Hasil] |
-| 1.000 | [Hasil] | [Hasil] |
-| 5.000 | [Hasil] | [Hasil] |
-| 10.000 | [Hasil] | [Hasil] |
+| 100 | 0.0200 | 0.0000 |
+| 500 | 0.0000 | 0.0200 |
+| 1.000 | 0.0000 | 0.0400 |
+| 2.000 | 0.0000 | 0.0200 |
+| 3.000 | 0.0200 | 0.0600 |
 
 ### 7.1 Konfigurasi Pengujian
 
